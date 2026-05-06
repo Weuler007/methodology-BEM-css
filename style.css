@@ -1,0 +1,30 @@
+/* Estilo do bloco principal */
+.container {
+  display: flex;
+  gap: 10px;
+  margin: 20px;
+}
+
+/* Estilo padrão dos itens */
+.container__item {
+  padding: 20px;
+  background: lightblue;
+  border-radius: 5px;
+  text-align: center;
+  font-weight: bold;
+  cursor: pointer; /* Para interação */
+}
+
+/* Modificador: destaque */
+.container__item--highlight {
+  background: gold;
+  color: black;
+}
+
+/* Modificador: desativado */
+.container__item--disabled {
+  background: lightgray;
+  color: #666;
+  opacity: 0.6;
+  cursor: not-allowed;
+}
